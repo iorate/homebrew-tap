@@ -13,13 +13,13 @@
 class Wafu < Formula
   desc "Keyboard-driven dual-pane file manager"
   homepage "https://github.com/iorate/wafu"
-  version "0.8.0"
+  version "0.8.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/iorate/wafu/releases/download/v0.8.0/wafu-v0.8.0-macos-arm64.tar.gz"
-      sha256 "25fbc645a2aec1d250d20131b2ba50c908b4fca3d2610e3fcbe8b1c12cf930cb"
+      url "https://github.com/iorate/wafu/releases/download/v0.8.1/wafu-v0.8.1-macos-arm64.tar.gz"
+      sha256 "5cbfcee56c5d7286c7fcdeeca7d5917149be2b3ea9baebf200b76584385b222b"
     end
   end
 
@@ -27,8 +27,8 @@ class Wafu < Formula
   # and libraries and would not use Homebrew's.
   on_linux do
     on_intel do
-      url "https://github.com/iorate/wafu/releases/download/v0.8.0/wafu-v0.8.0-linux-x64.tar.gz"
-      sha256 "851bb2543e502534c6d734d67281a2b1306d478be37f28bdb3e768cecbe32d52"
+      url "https://github.com/iorate/wafu/releases/download/v0.8.1/wafu-v0.8.1-linux-x64.tar.gz"
+      sha256 "d065590962b4d534f45597f9f75d8e19ee635cfe321c3cd6e720e6dc507b14e6"
     end
   end
 
