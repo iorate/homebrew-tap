@@ -1,25 +1,25 @@
 class Changesette < Formula
   desc "A version and changelog manager using the changesets file format"
   homepage "https://github.com/iorate/changesette"
-  version "7.3.1"
+  version "7.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.3.1/changesette-aarch64-apple-darwin.tar.xz"
-      sha256 "0a4e9266c12b8e41cc86e34af5e79a00704f13be3d6b5124fb3945196d504a09"
+      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.0/changesette-aarch64-apple-darwin.tar.xz"
+      sha256 "d49f1cbbcf157adf5e236bbe1e5cd4bbcaa3e867a9f0ec9f7d73ac43efd7a77e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.3.1/changesette-x86_64-apple-darwin.tar.xz"
-      sha256 "e3445b8fa3628b2000baff9b38168531e759c3ce237c48567f6cf79ac4e20875"
+      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.0/changesette-x86_64-apple-darwin.tar.xz"
+      sha256 "580158bdcbff4144a6a3bbdef0f985bf64c9d552cdcfc209b3760b3137125237"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.3.1/changesette-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e26af0f38ba765ec709c588b3d2b9a3fd2f0d9f3ed07a317c42a5e561e99845d"
+      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.0/changesette-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0f81d160639847e7e40e89ffc09cb281a0cd6b4868c8ab96a62d3898a910a951"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.3.1/changesette-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9525080e5dd857c9109a655f3767fc9de13f99895b183f2c6fb50db5d301128b"
+      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.0/changesette-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1f4de7fe32aa917e3c98483f04c0391f8eaa51e692a5d2ea02655742a17e1754"
     end
   end
   license "MIT"
