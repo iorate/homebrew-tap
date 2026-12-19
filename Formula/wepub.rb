@@ -1,25 +1,25 @@
 class Wepub < Formula
   desc "CLI to publish browser extensions to Chrome Web Store, Firefox Add-ons, and Edge Add-ons"
   homepage "https://github.com/iorate/wepub"
-  version "1.0.7"
+  version "1.0.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.7/wepub-aarch64-apple-darwin.tar.xz"
-      sha256 "52fd5478ae73e426b027dc94f52022534dc5ecba098bb57c47411a93d119a5fd"
+      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.8/wepub-aarch64-apple-darwin.tar.xz"
+      sha256 "bc7359213b0b0999205c720959dda7208c5b1462146da3e1542a1d1d35cec149"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.7/wepub-x86_64-apple-darwin.tar.xz"
-      sha256 "3c7bba01958c54a15f0b7054723c79953c0d28291e7e9bdc2ec9d571a0c19f01"
+      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.8/wepub-x86_64-apple-darwin.tar.xz"
+      sha256 "4d3ad08530d1f9fd38a9e97e9876bde28a23bae431a46bceed659e6cfd609a43"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.7/wepub-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ed018d63a52de6aaf08adb69cdb2e5d77dadba88cdfcfa6e67644272478ee15e"
+      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.8/wepub-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bee5b58061883ddb3519312785d0c3c59b2f846e3c91ec2bccc76e89e95e7db3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.7/wepub-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e37a40ca981cc7edfbf13e0952974bd2817c40b025dcb483aa382264175f3f00"
+      url "https://github.com/iorate/wepub/releases/download/wepub-v1.0.8/wepub-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "43bd8fe6b75bd8695024087a3601a1509e19af61251a489e2f7fe50a72ae06f6"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
