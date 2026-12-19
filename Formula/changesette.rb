@@ -1,74 +1,40 @@
+# Formula/changesette.rb in iorate/homebrew-tap is generated from
+# packaging/changesette.rb in iorate/changesette by the release workflow there,
+# which fills in the version and the checksums. Edit packaging/changesette.rb,
+# not the copy in the tap.
 class Changesette < Formula
-  desc "A version and changelog manager using the changesets file format"
+  desc "Version and changelog manager using the changesets file format"
   homepage "https://github.com/iorate/changesette"
-  version "7.4.1"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.1/changesette-aarch64-apple-darwin.tar.xz"
-      sha256 "ce96098a747feb793656a3ca1dc0d5dbc4067eedceca112ef9c814227f35ba10"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.1/changesette-x86_64-apple-darwin.tar.xz"
-      sha256 "49323bdbcff8151db5b85fa74bc8cfd0dff1a6674bba4877e989f5b9e602ddf3"
-    end
-  end
-  if OS.linux?
-    if Hardware::CPU.arm?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.1/changesette-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5aac8bc48878145d370e594daf6cc97c1dac431858cd7e17b356e29997546bec"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/iorate/changesette/releases/download/changesette-v7.4.1/changesette-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "241d192e6fe0c22534ed579fc189293dc6cef7579ca3576b9e1717e65d42ee7e"
-    end
-  end
+  version "7.5.0"
   license "MIT"
 
-  BINARY_ALIASES = {
-    "aarch64-apple-darwin":      {},
-    "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin":       {},
-    "x86_64-pc-windows-gnu":     {},
-    "x86_64-unknown-linux-gnu":  {},
-  }.freeze
-
-  def target_triple
-    cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
-    os = OS.mac? ? "apple-darwin" : "unknown-linux-gnu"
-
-    "#{cpu}-#{os}"
+  on_macos do
+    on_arm do
+      url "https://github.com/iorate/changesette/releases/download/v7.5.0/changesette-v7.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3e4181503e8ebd30d402bf146ede2993bf9d3ba5d9ec42acc96938e5ab03c36e"
+    end
+    on_intel do
+      url "https://github.com/iorate/changesette/releases/download/v7.5.0/changesette-v7.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "18760b1d43cd9a4cfab468db41ae98b393c1e1d5a752e64a8dd2c7fc84d493c4"
+    end
   end
 
-  def install_binary_aliases!
-    BINARY_ALIASES[target_triple.to_sym].each do |source, dests|
-      dests.each do |dest|
-        bin.install_symlink bin/source.to_s => dest
-      end
+  on_linux do
+    on_arm do
+      url "https://github.com/iorate/changesette/releases/download/v7.5.0/changesette-v7.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dcfa8f259a73ff01bd205bd27234fbd1a6a2590a321435d3abc1cb7085c3f839"
+    end
+    on_intel do
+      url "https://github.com/iorate/changesette/releases/download/v7.5.0/changesette-v7.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "210d6f7b3e39c016f01353736b97bdf65361cbfb55ab50774e02e545bc4a6922"
     end
   end
 
   def install
-    if OS.mac? && Hardware::CPU.arm?
-      bin.install "changesette"
-    end
-    if OS.mac? && Hardware::CPU.intel?
-      bin.install "changesette"
-    end
-    if OS.linux? && Hardware::CPU.arm?
-      bin.install "changesette"
-    end
-    if OS.linux? && Hardware::CPU.intel?
-      bin.install "changesette"
-    end
+    bin.install "changesette"
+  end
 
-    install_binary_aliases!
-
-    # Homebrew will automatically install these, so we don't need to do that
-    doc_files = Dir["README.*", "readme.*", "LICENSE", "LICENSE.*", "CHANGELOG.*"]
-    leftover_contents = Dir["*"] - doc_files
-
-    # Install any leftover files in pkgshare; these are probably config or
-    # sample files.
-    pkgshare.install(*leftover_contents) unless leftover_contents.empty?
+  test do
+    assert_match version.to_s, shell_output("#{bin}/changesette --version")
   end
 end
