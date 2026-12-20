@@ -5,28 +5,28 @@
 class Wepub < Formula
   desc "Publish browser extensions to Chrome Web Store, Firefox Add-ons, Edge Add-ons"
   homepage "https://github.com/iorate/wepub"
-  version "1.1.2"
+  version "1.1.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/iorate/wepub/releases/download/v1.1.2/wepub-v1.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "f1b5a707de6da7373696d9342f360c69ec829a8462ede23ae10db55eb3a08465"
+      url "https://github.com/iorate/wepub/releases/download/v1.1.3/wepub-v1.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "cf8e6d3c593272677483d29cd0badb7be13528d4cf3c15b3578e23f2f075aa0a"
     end
     on_intel do
-      url "https://github.com/iorate/wepub/releases/download/v1.1.2/wepub-v1.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "0fa8a273d2a05a006ad4f818eaa10289cb71e37439f522d19045fe4c9b6e8694"
+      url "https://github.com/iorate/wepub/releases/download/v1.1.3/wepub-v1.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "8733a6f12a467d9848ac8d0b7fe111dba3cac00ad0e29b133494a8fe36a093cc"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/iorate/wepub/releases/download/v1.1.2/wepub-v1.1.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2fdf7910a10ce389329dfcd0ea55d4d11ea6ed0196aa82640922b510b98096b7"
+      url "https://github.com/iorate/wepub/releases/download/v1.1.3/wepub-v1.1.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2955e1e305c686486ac9660116545710ed94e7cda2f2f0aae28496c055dd1011"
     end
     on_intel do
-      url "https://github.com/iorate/wepub/releases/download/v1.1.2/wepub-v1.1.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6e1861887216055050c20a3db893e0af062e93f5ad8ea5f1d46cfc58379f5891"
+      url "https://github.com/iorate/wepub/releases/download/v1.1.3/wepub-v1.1.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "aaabd5474aac51074681603e51a68acdd322e8d2b6b9dfeb366d8506550631ae"
     end
   end
 
