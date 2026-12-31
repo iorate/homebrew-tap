@@ -5,28 +5,28 @@
 class Changesette < Formula
   desc "Version and changelog manager using the changesets file format"
   homepage "https://github.com/iorate/changesette"
-  version "7.5.4"
+  version "7.5.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/iorate/changesette/releases/download/v7.5.4/changesette-v7.5.4-aarch64-apple-darwin.tar.gz"
-      sha256 "3dcfac263d38c290a8d259b337280f671a14e460069ac3e0bd3638248333faba"
+      url "https://github.com/iorate/changesette/releases/download/v7.5.5/changesette-v7.5.5-aarch64-apple-darwin.tar.gz"
+      sha256 "318235d981e8a82e150069f3948c64bcecb9a0df41d719011b646e4f6c7134c2"
     end
     on_intel do
-      url "https://github.com/iorate/changesette/releases/download/v7.5.4/changesette-v7.5.4-x86_64-apple-darwin.tar.gz"
-      sha256 "3301daed5046f19cd46c43f874da93b848a27cd9d51c6d7e646555526acbdf12"
+      url "https://github.com/iorate/changesette/releases/download/v7.5.5/changesette-v7.5.5-x86_64-apple-darwin.tar.gz"
+      sha256 "55d1cae946868cd584f8d88f1f0b27b874f4062a2c0fa5cc7aed728b300d7a82"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/iorate/changesette/releases/download/v7.5.4/changesette-v7.5.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1ef19c62e94d96e34e46bc6ee6f45e25beb883d904e1604a0904ffa038df54cf"
+      url "https://github.com/iorate/changesette/releases/download/v7.5.5/changesette-v7.5.5-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7f43777fc6174cc172e566d073444438636f10650ee1c1b17acf955e18e617f9"
     end
     on_intel do
-      url "https://github.com/iorate/changesette/releases/download/v7.5.4/changesette-v7.5.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d47b4064d939e6c78227cfc1a60bbec335b19e4b1049d7f6e94681b383bd36c3"
+      url "https://github.com/iorate/changesette/releases/download/v7.5.5/changesette-v7.5.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6170a2b9199c96e3ce2725cd97bb6ffee492859e9f08f5a48abfdded549c7ec3"
     end
   end
 
